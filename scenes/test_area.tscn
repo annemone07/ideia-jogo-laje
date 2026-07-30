@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bi2bfyqbku37i"]
+
+[ext_resource type="PackedScene" uid="uid://b8kr726ajf284" path="res://scenes/playerR.tscn" id="1_rfpkf"]
+[ext_resource type="PackedScene" uid="uid://dtr66yw3makp4" path="res://scenes/playerL.tscn" id="2_6fnve"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_fw7ol"]
+
+[node name="testArea" type="Node2D" unique_id=1850973622]
+
+[node name="floor" type="StaticBody2D" parent="." unique_id=350679404]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="floor" unique_id=201096856]
+shape = SubResource("WorldBoundaryShape2D_fw7ol")
+
+[node name="playerR" parent="." unique_id=781078521 instance=ExtResource("1_rfpkf")]
+position = Vector2(112, -87)
+
+[node name="playerL" parent="." unique_id=951267143 instance=ExtResource("2_6fnve")]
+position = Vector2(-94, -94)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1078067837]
+
+[node name="Camera2D" type="Camera2D" parent="CanvasLayer" unique_id=1722732141]
